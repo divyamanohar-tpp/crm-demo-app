@@ -1,0 +1,24 @@
+description: >
+  ContractFlow is a CRM, Job Management, Estimation, Scheduling, and Invoicing
+  platform for Roofing, Construction, Home Services, Solar, HVAC, Plumbing, and
+  General Contractors. It is a multi-tenant SaaS application where each company
+  has its own isolated data. Users have roles: Owner, Sales Rep, Project Manager,
+  and Crew Member, each with different access levels.
+
+  Core modules: Dashboard (KPIs, activity feed), Lead Management (CRUD, search,
+  status tracking), CRM / Customers (profiles, activity timeline), Opportunity
+  Pipeline (Kanban board), Estimation Engine (line items, taxes, totals), Job
+  Management (status tracking, crew assignments), Scheduling (calendar view,
+  events), and Invoicing (status tracking, line items).
+
+rules:
+  - All actions require the user to be logged in; unauthenticated requests redirect to /login
+  - Data is tenant-scoped — users only see data belonging to their own company
+  - The Owner role has full access to all modules including settings
+  - Sales Reps can manage leads, customers, opportunities, and estimates
+  - Project Managers can manage jobs, scheduling, and invoices
+  - Crew Members have read-only access to their assigned jobs and schedule
+  - Deleting records is permanent and cannot be undone
+  - Lead statuses follow the progression: New → Contacted → Qualified → Proposal → Won / Lost
+  - Job statuses follow: Pending → Scheduled → In Progress → Completed → Invoiced
+  - Invoice statuses follow: Draft → Sent → Paid / Overdue / Cancelled

@@ -1,0 +1,23 @@
+{
+  "name": "contractflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm run dev --workspace=@contractflow/api",
+    "dev:web": "npm run dev --workspace=@contractflow/web",
+    "build": "npm run build --workspaces --if-present",
+    "db:generate": "npm run generate --workspace=@contractflow/database",
+    "db:migrate": "npm run migrate --workspace=@contractflow/database",
+    "db:push": "npm run push --workspace=@contractflow/database",
+    "db:seed": "npm run seed --workspace=@contractflow/database",
+    "db:studio": "npm run studio --workspace=@contractflow/database"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

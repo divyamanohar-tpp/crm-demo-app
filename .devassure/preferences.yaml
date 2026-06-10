@@ -1,0 +1,6 @@
+browsers:
+  default:
+    browser: chromium
+    resolution: 1440 x 900
+    headless: true
+workers: 2

@@ -1,0 +1,49 @@
+default:
+  url: 'http://localhost:3000'
+  users:
+    owner:
+      user_name: 'owner@summitroofing.com'
+      password: 'password123'
+    sales_rep:
+      user_name: 'sales@summitroofing.com'
+      password: 'password123'
+    project_manager:
+      user_name: 'pm@summitroofing.com'
+      password: 'password123'
+    crew_member:
+      user_name: 'crew@summitroofing.com'
+      password: 'password123'
+  company: 'Summit Roofing'
+  sample_lead:
+    first_name: 'John'
+    last_name: 'Doe'
+    email: 'john.doe@example.com'
+    phone: '555-0101'
+    address: '123 Main St, Austin, TX 78701'
+    source: 'Website'
+  sample_customer:
+    first_name: 'Jane'
+    last_name: 'Smith'
+    email: 'jane.smith@example.com'
+    phone: '555-0202'
+    address: '456 Oak Ave, Austin, TX 78702'
+  sample_estimate:
+    title: 'Roof Replacement Estimate'
+    line_item_description: 'Shingle replacement - 2000 sq ft'
+    line_item_unit_price: '450'
+    line_item_quantity: '1'
+  sample_job:
+    title: 'Roof Replacement Project'
+    description: 'Full shingle replacement for residential property'
+  sample_invoice:
+    title: 'Invoice - Roof Replacement'
+
+staging:
+  url: 'http://staging.contractflow.example.com'
+  users:
+    owner:
+      user_name: 'owner@staging.example.com'
+      password: 'stagingPass123'
+    sales_rep:
+      user_name: 'sales@staging.example.com'
+      password: 'stagingPass123'
